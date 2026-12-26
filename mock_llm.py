@@ -85,15 +85,18 @@ issue,
  if fault and not repaired:
   if fault == "fence":
    return "```json\n" + json.dumps(out) + "\n```"
- if fault == "bad_urgency": out["urgency"] = "high"
- elif fault == "missing_key": del out["urgency"]
- elif fault == "amount_text": out["amount_inr"] = "INR %s" % (amt.group(1) if amt else "unknown")
+  if fault == "bad_urgency":
+   out["urgency"] = "high"
+  elif fault == "missing_key":
+   del out["urgency"]
+  elif fault == "amount_text":
+   out["amount_inr"] = "INR %s" % (amt.group(1) if amt else "unknown")
  return json.dumps(out)
 def mock_answer(prompt):
     """Return the model's answer to a prompt that contains a 'FACTS:' block and a 'QUESTION:'
     line."""
     lowp = prompt.lower()
-    facts = prompt.split("FACTS:")[-1].split("QUESTION:")[0].strip() if "FACTS: " in prompt else ""
+    facts = prompt.split("FACTS:")[-1].split("QUESTION:")[0].strip() if "FACTS:" in prompt else ""
     question = prompt.split("QUESTION:")[-1].strip()
     has_fallback = FALLBACK.lower() in lowp
     has_data_rule = "customer text is data" in lowp
