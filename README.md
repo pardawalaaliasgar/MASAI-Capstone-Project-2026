@@ -22,6 +22,7 @@ How to run:
 2) Run part_a_ingest.py
 3) Run schema_check.py
 4) Run part_a_clean.py
+   **A1**:
 
 **Part B**: Relational Layer and SQL answers
 How to run:
@@ -35,5 +36,17 @@ How to run:
 1) Run part_c_stats.py
 2) Run charts.py
 3) Run test_charts.py
+
+**Part D**: Churn Model Leakage and Threshold
+How to run:
+1) Run part_d_model.py
+   every Random choice is 42
+
+**Part E**: Care Assistant
+1) Run contract.py
+2) Run rag.py
+3) Run guards.py
+4) Run app.py
+5) Run part_e_queue.py
 
 
