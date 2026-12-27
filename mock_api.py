@@ -1,3 +1,4 @@
+
 """Offline stand-in for a paginated REST endpoint (no network, no key).
 Provided verbatim. Its behaviour depends only on its own call counter, so every run is
 identical."""
