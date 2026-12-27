@@ -1,0 +1,6 @@
+test_id,description,statistic,df,p_value,decision
+T1,Two-sided one-sample t-test: mean resolution time = 24 hours,7.30417628410448,3491,3.439193180554574e-13,reject_H0
+T2,Two-sided weekday vs weekend mean resolution time t-test,-1.3413185632874682,3490,0.17990432259572067,fail_to_reject_H0
+T3,Two-sided paired t-test of agent hours_before - hours_after,4.818961631162931,29,4.194968268798847e-05,reject_H0
+T4,One-way ANOVA of resolution time across four metro cities,12.381246932660217,3,4.9639262232253783e-08,reject_H0
+T5,Chi-square test of metro city and ticket channel independence,42.39083903174848,6,1.53930138850566e-07,reject_H0
