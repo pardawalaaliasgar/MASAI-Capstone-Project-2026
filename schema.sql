@@ -1,6 +1,3 @@
--- .bail on
--- .open "data\care.db"
-
 -- Reset the tables created by the Python script.
 DROP TABLE IF EXISTS monthly_usage;
 DROP TABLE IF EXISTS tickets;
