@@ -22,7 +22,8 @@ How to run:
 2) Run part_a_ingest.py
 3) Run schema_check.py
 4) Run part_a_clean.py
-   **A1**:
+
+**A1**:
 
 **Part B**: Relational Layer and SQL answers
 How to run:
